@@ -1,0 +1,36 @@
+{
+  "name": "@karthikn2510/validation-helpers",
+  "version": "1.0.0",
+  "description": "Lightweight validation helpers for JavaScript and TypeScript.",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "clean": "rm -rf dist"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "validation",
+    "email",
+    "phone",
+    "password",
+    "url",
+    "helpers",
+    "typescript"
+  ],
+  "author": "Karthikeyan Pitchaiya",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
